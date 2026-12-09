@@ -52,28 +52,17 @@ onMounted(() => {
   digitar();
 })
 
+
+
 </script>
 
 <template>
   <div class="mt-9 mb-4 text-center text-4xl font-tech font-bold text-gray-800">
     <span class="text-gray-300">{{ textoExibido }}</span>
-    <span v-if="mostrarCursor" class="text-red-400">|</span>
+    <span v-if="mostrarCursor" class="text-[#2E7AFF]">|</span>
   </div>
   <main class="mx-auto max-w-6xl px-4 py-6 text-gray-300 sm:px-6 lg:px-8">
-    <div class="flex gap-6 justify-center mb-10">
-      <a 
-      href="/arquivos/cv-ptbr-matheusipper.pdf"  
-      target="_blank" 
-      class="p-2 font-geist text-sm rounded-full border border-red-400 hover:bg-red-400 transition duration-300">
-        Resumo • PT
-      </a>
-      <a 
-      href="/arquivos/cv-en-matheuskipper.pdf" 
-      target="_blank" 
-      class="p-2 font-geist text-sm rounded-full border border-red-400 hover:bg-red-400 transition duration-300">
-        Resume • EN
-      </a>
-    </div>
+    
     <nav
       aria-label="Portfolio sections"
       class="border-b border-slate-800"
@@ -88,14 +77,14 @@ onMounted(() => {
             :aria-current="activeItem === item.id ? 'page' : undefined"
             class="cursor-pointer relative px-2 pb-4 font-code text-sm tracking-wide transition-colors duration-200"
             :class="activeItem === item.id
-              ? 'text-red-400'
+              ? 'text-[#2E7AFF]'
               : 'text-slate-600 hover:text-slate-300'"
             @click="activeItem = item.id"
           >
             <{{ t(item.label) }}/>
             <span
               v-if="activeItem === item.id"
-              class="absolute inset-x-0 bottom-0 h-px bg-red-500"
+              class="absolute inset-x-0 bottom-0 h-px bg-[#2E7AFF]"
             />
           </button>
         </li>
@@ -109,3 +98,24 @@ onMounted(() => {
     </section>
   </main>
 </template>
+
+<style>
+/* .btn-copiar {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  font-family: sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  color: #ffffff;
+  background-color: #2563eb;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+.btn-copiar:hover {
+  background-color: #1d4ed8;
+} */
+</style>

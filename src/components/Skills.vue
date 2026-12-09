@@ -18,15 +18,15 @@ const skills = [
 
 <template>
   <section aria-labelledby="skills-title">
-    <h1 id="skills-title" class="font-geist text-3xl font-bold mb-4"><span class="text-red-400">[</span> skills <span class="text-red-400">]</span></h1>
+    <h1 id="skills-title" class="font-geist text-3xl font-bold mb-4"><span class="text-[#2E7AFF]">[</span> skills <span class="text-[#2E7AFF]">]</span></h1>
     <!-- Borda inferior -->
-    <div class="border-b border-red-400 mb-8"></div>
+    <div class="border-b border-[#2E7AFF] mb-8"></div>
 
     <ul class="grid grid-cols-1 gap-3 xs:grid-cols-1 sm:grid-cols-3 lg:grid-cols-4">
       <li
         v-for="skill in skills"
         :key="skill.name"
-        class="cursor-default font-geist group flex items-center gap-3 border border-slate-700 px-4 py-3 text-lg text-slate-400 transition-colors duration-200 hover:border-red-400 hover:text-red-400"
+        class="cursor-default font-geist group flex items-center gap-3 border border-slate-700 px-4 py-3 text-lg text-slate-400 transition-colors duration-200 hover:border-[#2E7AFF] hover:text-[#2E7AFF]"
       >
         <i
           :class="skill.icon"

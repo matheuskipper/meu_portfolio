@@ -7,16 +7,16 @@ const { t } = useI18n();
 
 <template>
   <section aria-labelledby="education-title">
-    <h1 id="education-title" class="mb-4 font-geist text-3xl font-bold"><span class="text-red-400">[</span> {{t('education.title')}} <span class="text-red-400">]</span></h1>
-    <div class="mb-8 border-b border-red-400"></div>
+    <h1 id="education-title" class="mb-4 font-geist text-3xl font-bold"><span class="text-[#2E7AFF]">[</span> {{t('education.title')}} <span class="text-[#2E7AFF]">]</span></h1>
+    <div class="mb-8 border-b border-[#2E7AFF]"></div>
 
     <div class="grid gap-4 md:grid-cols-2 cursor-default">
       <article
-        class="group relative flex h-full flex-col overflow-hidden border border-slate-800 bg-slate-900/20 p-5 transition duration-300 hover:border-red-400 hover:bg-slate-900/40"
+        class="group relative flex h-full flex-col overflow-hidden border border-slate-800 bg-slate-900/20 p-5 transition duration-300 hover:border-[#2E7AFF] hover:bg-slate-900/40"
       >
-        <div class="absolute transition duration-300 group-hover:bg-red-400" />
+        <div class="absolute transition duration-300 group-hover:bg-[#2E7AFF]" />
         <div class="mb-6 flex items-start justify-between gap-4">
-          <span class="border border-red-400 px-2 py-1 font-geist text-xs tracking-wider text-red-400">
+          <span class="border border-[#2E7AFF] px-2 py-1 font-geist text-xs tracking-wider text-[#2E7AFF]">
             {{t('education.ongoing')}}
           </span>
         </div>
@@ -27,7 +27,7 @@ const { t } = useI18n();
             {{t('education.postgraduateTitle')}}
           </h2>
           <p class="mt-3 font-geist text-sm text-slate-400">SENAC</p>
-          <p class="mt-1 font-mono text-xs text-red-400">2026 — 2027</p>
+          <p class="mt-1 font-mono text-xs text-[#2E7AFF]">2026 — 2027</p>
         </div>
 
         <div class="mt-8 flex h-16 items-center border-t border-slate-800 pt-4">
@@ -36,9 +36,9 @@ const { t } = useI18n();
       </article>
 
       <article
-        class="group relative flex h-full flex-col overflow-hidden border border-slate-800 bg-slate-900/20 p-5 transition duration-300 hover:border-red-400 hover:bg-slate-900/40"
+        class="group relative flex h-full flex-col overflow-hidden border border-slate-800 bg-slate-900/20 p-5 transition duration-300 hover:border-[#2E7AFF] hover:bg-slate-900/40"
       >
-        <div class="absolute transition duration-300 group-hover:bg-red-400" />
+        <div class="absolute transition duration-300 group-hover:bg-[#2E7AFF]" />
         <div class="mb-6 flex items-start justify-between gap-4">
           <span class="border border-slate-700 px-2 py-1 font-geist text-xs tracking-wider text-slate-400">
             {{t('education.completed')}}
@@ -51,7 +51,7 @@ const { t } = useI18n();
             {{t('education.graduationTitle')}}
           </h2>
           <p class="mt-3 font-geist text-sm text-slate-400">UniRitter</p>
-          <p class="mt-1 font-mono text-xs text-red-400">2023 — 2025</p>
+          <p class="mt-1 font-mono text-xs text-[#2E7AFF]">2023 — 2025</p>
         </div>
 
         <div class="mt-8 flex h-16 items-center border-t border-slate-800 pt-4">

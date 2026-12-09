@@ -48,23 +48,23 @@ const experiences = [
 <template>
   <section aria-labelledby="experience-title">
     <h1 id="experience-title" class="mb-4 font-geist text-3xl font-bold">
-      <span class="text-red-400">[</span> {{ t('experience.title') }} <span class="text-red-400">]</span>
+      <span class="text-[#2E7AFF]">[</span> {{ t('experience.title') }} <span class="text-[#2E7AFF]">]</span>
     </h1>
-    <div class="mb-8 border-b border-red-400"></div>
+    <div class="mb-8 border-b border-[#2E7AFF]"></div>
 
     <div class="grid gap-4 md:grid-cols-2">
       <article
         v-for="experience in experiences"
         :key="`${experience.company}-${experience.titleKey}`"
-        class="group flex h-full flex-col border border-slate-700 bg-slate-950/20 p-4 transition duration-300 hover:border-red-400 hover:bg-slate-900/40 sm:p-5"
+        class="group flex h-full flex-col border border-slate-700 bg-slate-950/20 p-4 transition duration-300 hover:border-[#2E7AFF] hover:bg-slate-900/40 sm:p-5"
       >
         <div class="mb-3 flex items-start justify-between gap-4">
-          <h2 class="font-geist text-sm font-bold text-red-400">
+          <h2 class="font-geist text-sm font-bold text-[#2E7AFF]">
             {{ experience.company }}
           </h2>
           <span
             class="shrink-0 text-[10px] uppercase tracking-wide"
-            :class="experience.isCurrent ? 'text-red-400' : 'text-slate-500'"
+            :class="experience.isCurrent ? 'text-[#2E7AFF]' : 'text-slate-500'"
           >
             <span aria-hidden="true">●</span> {{ t(experience.statusKey) }}
           </span>

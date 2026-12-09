@@ -7,7 +7,9 @@ const messages = {
       ocupation: 'Desenvolvedor Web',
       name: 'Matheus Kipper',
       description: 'Desenvolvedor Web com foco em frameworks como Vue.js e React, ambos com Tailwind CSS. Para Backend, utilizo Node.js com Express.',
-      location: 'Porto Alegre, RS'
+      location: 'Porto Alegre, RS',
+      codeBlockH1: 'Construir & Aprender',
+      codeBlockP: 'Transformando ideias em projetos.',
     },
     greeting: {
       message: 'Bem-vindo ao meu portfólio!'
@@ -85,7 +87,9 @@ const messages = {
       ocupation: 'Web Developer',
       name: 'Matheus Kipper',
       description: 'Web Developer focused on frameworks like Vue.js and React, both with Tailwind CSS. For Backend, I use Node.js with Express.',
-      location: 'Porto Alegre, RS'
+      location: 'Porto Alegre, RS',
+      codeBlockH1: 'Build & Learn',
+      codeBlockP: 'Turning ideas into projects.',
     },
     greeting: {
       message: 'Welcome to my portfolio!'
