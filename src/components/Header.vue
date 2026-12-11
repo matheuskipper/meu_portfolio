@@ -33,18 +33,29 @@ const copiarEmail = () => {
   });
 }
 const emailCopiado = ref(false);
+
+const scrollToTop = () => {
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
 </script>
 
 <template>
     <header class="relative border-b border-[#2E7AFF] px-6 py-14 text-slate-400 sm:px-10 lg:px-12">
-      <button 
+      <div class="fixed inset-x-0 top-0 z-50 flex items-center border-b border-slate-700 bg-[#16171d] px-6 py-3 sm:px-10 lg:px-12">
+      <img 
+      src="/src/assets/logo_portfolio.png" 
+      width="30" 
+      v-on:click="scrollToTop"
+      class="cursor-pointer">
+        <button
         @click="toggleLanguage"
-        class="absolute right-4 top-4 rounded bg-gray-800 px-4 py-2
+        class="ml-auto rounded bg-gray-800 px-4 py-1
              text-sm text-white transition border border-gray-600 cursor-pointer
-             hover:border-[#2E7AFF] hover:text-[#2E7AFF] hover:border sm:right-6 sm:top-6"
+             hover:border-[#2E7AFF] hover:text-[#2E7AFF] hover:border"
       >
         {{ currentLocale === 'pt' ? 'EN 🇺🇸' : 'PT 🇧🇷' }}
       </button>
+      </div>
       <div class="mx-auto grid max-w-6xl items-center gap-10 md:grid-cols-[minmax(0,1fr)_20rem] md:gap-16 lg:grid-cols-[minmax(0,1fr)_22rem] mt-5">
         <div class="order-2 text-center md:order-1 md:text-left">
           <h1 class="font-tech text-4xl font-bold text-slate-200 sm:text-5xl lg:text-6xl">
@@ -53,12 +64,13 @@ const emailCopiado = ref(false);
             <span class="animate-blink font-code font-bold text-[#2E7AFF]">_</span>
           </h1>
           <h2 class="mt-5 font-code text-base text-slate-300 sm:text-lg">
-            <span class="font-geist text-xs text-[#2E7AFF]">{{ '</> ' }}</span>{{ $t('header.ocupation') }}
+            <span class="font-geist text-sm text-[#2E7AFF]">{{ '</> ' }}</span>{{ $t('header.ocupation') }}
           </h2>
           <div class="mt-5 flex flex-wrap justify-center gap-2 md:justify-start">
             <span class="border border-slate-700 px-2 py-1 font-code text-xs text-slate-400">Vue.js</span>
             <span class="border border-slate-700 px-2 py-1 font-code text-xs text-slate-400">React</span>
             <span class="border border-slate-700 px-2 py-1 font-code text-xs text-slate-400">Tailwind CSS</span>
+            <span class="border border-slate-700 px-2 py-1 font-code text-xs text-slate-400">TypeScript</span>
             <span class="border border-slate-700 px-2 py-1 font-code text-xs text-slate-400">Node.js</span>
           </div>
           <p class="mt-7 max-w-2xl text-pretty font-geist text-base leading-7 text-slate-400">
@@ -96,7 +108,7 @@ const emailCopiado = ref(false);
         </div>
         
 
-        <div class="order-1 w-full max-w-md justify-self-center border border-[#2E7AFF] bg-[#101117] shadow-[8px_8px_0_#20232d] md:order-2">
+        <div class="order-1 w-full max-w-md justify-self-center border border-[#2E7AFF] bg-[#101117] md:order-2 transition-shadow duration-300 ease-in-out hover:shadow-[0_0_35px_rgba(46,122,255,0.4)]">
           <div class="flex items-center justify-between border-b border-slate-700 px-4 py-3">
             <div class="flex gap-1.5" aria-hidden="true">
               <span class="h-2.5 w-2.5 rounded-full bg-red-400"></span>
@@ -116,7 +128,7 @@ const emailCopiado = ref(false);
             <p><span class="mr-4 text-slate-600">8</span><span class="text-[#2E7AFF]">&lt;script setup&gt;</span></p>
             <p><span class="mr-4 text-slate-600">9</span>  <span class="text-violet-400">const</span> stack = [<span class="text-amber-300">'Vue'</span>, <span class="text-amber-300">'React'</span>]</p>
             <p><span class="mr-4 text-slate-600">10</span><span class="text-[#2E7AFF]">&lt;/script&gt;</span></p>
-            <p class="mt-3"><span class="mr-4 text-slate-600">11</span><span class="animate-blink text-[#2E7AFF]">_</span></p>
+            <p class="mt-3"><span class="mr-4 text-slate-600">11</span></p>
           </div>
         </div>
       </div>
@@ -124,10 +136,6 @@ const emailCopiado = ref(false);
 </template>
 
 <style scoped>
-.animate-blink {
-  animation: blink 1s step-start infinite;
-}
-
 @keyframes blink {
   50% {
     opacity: 0;

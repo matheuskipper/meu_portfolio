@@ -22,7 +22,7 @@ const skills = [
     <!-- Borda inferior -->
     <div class="border-b border-[#2E7AFF] mb-8"></div>
 
-    <ul class="grid grid-cols-1 gap-3 xs:grid-cols-1 sm:grid-cols-3 lg:grid-cols-4">
+    <ul class="grid grid-cols-1 gap-3 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
       <li
         v-for="skill in skills"
         :key="skill.name"

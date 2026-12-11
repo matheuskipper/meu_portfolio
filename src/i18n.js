@@ -6,7 +6,7 @@ const messages = {
     header: {
       ocupation: 'Desenvolvedor Web',
       name: 'Matheus Kipper',
-      description: 'Desenvolvedor Web com foco em frameworks como Vue.js e React, ambos com Tailwind CSS. Para Backend, utilizo Node.js com Express.',
+      description: 'Desenvolvedor Web com foco em frameworks como Vue.js e React, ambos com Tailwind CSS. Para Backend, utilizo TypeScript e Node.js com Express.',
       location: 'Porto Alegre, RS',
       codeBlockH1: 'Construir & Aprender',
       codeBlockP: 'Transformando ideias em projetos.',
