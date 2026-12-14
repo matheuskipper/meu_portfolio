@@ -1,5 +1,5 @@
 <template>
-  <footer class="mt-10 mb-5 border-t border-[#2E7AFF] pt-5 text-center text-slate-400">
+  <footer class="mt-10 mb-5 border-t border-slate-800 pt-5 text-center text-slate-400">
     <p class="font-code text-xs">&copy; {{currentYear}} Matheus Kipper. {{ t('footer.text') }}</p>
     <!-- social media icons -->
      <div class="mt-4">

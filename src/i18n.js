@@ -10,6 +10,8 @@ const messages = {
       location: 'Porto Alegre, RS',
       codeBlockH1: 'Construir & Aprender',
       codeBlockP: 'Transformando ideias em projetos.',
+      copyEmail: 'Copiar e-mail',
+      copiedEmail: 'E-mail copiado'
     },
     greeting: {
       message: 'Bem-vindo ao meu portfólio!'
@@ -90,6 +92,8 @@ const messages = {
       location: 'Porto Alegre, RS',
       codeBlockH1: 'Build & Learn',
       codeBlockP: 'Turning ideas into projects.',
+      copyEmail: 'Copy email',
+      copiedEmail: 'Email copied'
     },
     greeting: {
       message: 'Welcome to my portfolio!'

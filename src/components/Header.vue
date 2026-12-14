@@ -18,7 +18,6 @@ const copiarEmail = () => {
   const emailElement = document.getElementById('btn-copiar'); 
   navigator.clipboard.writeText(email).then(() => {
     const textoBtn = document.getElementById('texto-btn');
-    textoBtn.textContent = 'E-mail copiado!';
     emailElement.style.backgroundColor = '#2E7AFF';
     emailElement.style.borderColor = '#2E7AFF';
     setTimeout(() => {
@@ -27,7 +26,6 @@ const copiarEmail = () => {
     }, 2000);
     emailCopiado.value = true;
     setTimeout(() => {
-      textoBtn.textContent = 'Copiar e-mail';
       emailCopiado.value = false;
     }, 2000);
   });
@@ -41,7 +39,7 @@ const scrollToTop = () => {
 
 <template>
     <header class="relative border-b border-[#2E7AFF] px-6 py-14 text-slate-400 sm:px-10 lg:px-12">
-      <div class="fixed inset-x-0 top-0 z-50 flex items-center border-b border-slate-700 bg-[#16171d] px-6 py-3 sm:px-10 lg:px-12">
+      <div class="fixed inset-x-0 top-0 z-50 flex items-center border-b border-slate-800 bg-[#16171d] px-6 py-3 sm:px-10 lg:px-12">
       <img 
       src="/src/assets/logo_portfolio.png" 
       width="30" 
@@ -66,7 +64,7 @@ const scrollToTop = () => {
           <h2 class="mt-5 font-code text-base text-slate-300 sm:text-lg">
             <span class="font-geist text-sm text-[#2E7AFF]">{{ '</> ' }}</span>{{ $t('header.ocupation') }}
           </h2>
-          <div class="mt-5 flex flex-wrap justify-center gap-2 md:justify-start">
+          <div class="mt-5 flex flex-wrap justify-center gap-2 md:justify-start cursor-default">
             <span class="border border-slate-700 px-2 py-1 font-code text-xs text-slate-400">Vue.js</span>
             <span class="border border-slate-700 px-2 py-1 font-code text-xs text-slate-400">React</span>
             <span class="border border-slate-700 px-2 py-1 font-code text-xs text-slate-400">Tailwind CSS</span>
@@ -102,13 +100,13 @@ const scrollToTop = () => {
         <svg v-else xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
         <path d="M20 6 9 17l-5-5"></path>
         </svg>
-      <span id="texto-btn" class="font-code">Copiar e-mail</span>
+      <span id="texto-btn" class="font-code">{{ emailCopiado ? $t('header.copiedEmail') : $t('header.copyEmail') }}</span>
     </button>
     </div>
         </div>
         
 
-        <div class="order-1 w-full max-w-md justify-self-center border border-[#2E7AFF] bg-[#101117] md:order-2 transition-shadow duration-300 ease-in-out hover:shadow-[0_0_35px_rgba(46,122,255,0.4)]">
+        <div class="order-1 w-full max-w-md justify-self-center border border-[#2E7AFF] bg-[#101117] md:order-2 transition-shadow duration-300 ease-in-out hover:shadow-[0_0_35px_rgba(46,122,255,0.4)] cursor-default">
           <div class="flex items-center justify-between border-b border-slate-700 px-4 py-3">
             <div class="flex gap-1.5" aria-hidden="true">
               <span class="h-2.5 w-2.5 rounded-full bg-red-400"></span>
@@ -140,5 +138,9 @@ const scrollToTop = () => {
   50% {
     opacity: 0;
   }
+}
+
+.animate-blink {
+  animation: blink 1s step-end infinite;
 }
 </style>

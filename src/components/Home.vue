@@ -57,7 +57,7 @@ onMounted(() => {
 </script>
 
 <template>
-  <div class="mt-9 mb-4 text-center text-4xl font-tech font-bold text-gray-800">
+  <div class="mt-9 mb-4 text-center text-4xl font-tech font-bold text-gray-800 cursor-default">
     <span class="text-gray-300">{{ textoExibido }}</span>
     <span v-if="mostrarCursor" class="text-[#2E7AFF]">|</span>
   </div>
